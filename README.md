@@ -2,7 +2,7 @@
 
 A mod for the Steam game Standard Procedures (made for game version 1.0.9). It adds step-by-step reloading, grenades with a weapon in hand, leaning, going prone, rappelling, armor for both teams, a bomb gamemode and a ray gun.
 
-The first download isn't up yet. When it is, it will be under [Releases](https://github.com/reawa/sp-plus/releases).
+Download: [newest release](https://github.com/reawa/sp-plus/releases/latest)
 
 ## Install
 
