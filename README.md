@@ -1,6 +1,6 @@
 # SP+
 
-A mod for the Steam game Standard Procedures (made for game version 1.0.9). It adds step-by-step reloading, grenades with a weapon in hand, leaning, going prone, rappelling, armor for both teams, a bomb gamemode and a ray gun.
+A mod for the Steam game Standard Procedures (made for game version 1.0.9). It adds step-by-step reloading, grenades with a weapon in hand, leaning, going prone, rappelling gear and armor in the shop, a bomb gamemode, the Coil Pistol, and Night Shift, a co-op mode for up to 4 players against rounds of Sleepers.
 
 Download: [newest release](https://github.com/reawa/sp-plus/releases/latest)
 
