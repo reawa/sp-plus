@@ -1,16 +1,30 @@
-# SP+
+# SP+ for Standard Procedures
 
-A mod for the Steam game Standard Procedures (made for game version 1.0.9). It adds step-by-step reloading, grenades with a weapon in hand, leaning, going prone, rappelling gear and armor in the shop, a bomb gamemode, the Coil Pistol, and Night Shift, a co-op mode for up to 4 players against rounds of Sleepers.
+[Download SP+ 0.17.0 for Windows](https://github.com/reawa/sp-plus/releases/download/v0.17.0/SPPlus-0.17.0.zip) · [All releases](https://github.com/reawa/sp-plus/releases)
 
-Download: [newest release](https://github.com/reawa/sp-plus/releases/latest)
+**Bomb is the only mode SP+ adds.** Play on Street, District or Firm. The base game modes stay available. Tested offline on Standard Procedures 1.0.10.
 
-## Install
+## Play with friends
 
-1. Close the game.
-2. Download `SPPlus-x.y.z.zip` from the newest release and unzip it.
-3. Copy `Update SP+.bat` next to `Standard_Procedures.exe`. In Steam: right-click the game, Manage, Browse local files.
-4. Double-click it.
+1. Everyone closes the game and unzips the download. In Steam, right-click Standard Procedures and choose **Manage → Browse local files**.
+2. Copy **Update SP+.bat** beside **Standard_Procedures.exe** and run it. It fetches the latest release and replaces the SPPlus folder. Back up any private build first. If you already have the updater, just run it again.
+3. Restart the game on every PC. Have the host invite friends and select **BOMB (SP+)**. Everyone needs the same version with Bomb enabled. Older builds have a different mode list.
 
-Double-click it again whenever you want the newest version. It keeps your settings and your other mods. The keys and features are explained in `README.txt` inside the zip.
+For a manual install, move any old SPPlus folder out of the game first. Copy the ZIP’s mods folder into the game directory. Use the included override.cfg only for a fresh install. If you already have one, add `SPPlus="*res://mods/SPPlus/mod.gd"` under `[autoload]`. See README.txt for settings and removal.
 
-This is a fan-made mod, not connected to the makers of Standard Procedures.
+## Win a round
+
+Zelenomash brings the bomb inside the A or B ring, looks down at the floor and holds grab for **5 seconds**. SMOG has **60 seconds** to reach the planted bomb and hold grab for **10 seconds**. Default matches are first to five wins, with a side swap after round four.
+
+## Controls
+
+| Action | Default controls |
+| --- | --- |
+| Reload a magazine-fed gun | R to take a spare, R to load it, F to chamber |
+| Throw with a weapon in hand | 5 to draw, R to prime, hold and release Q to throw |
+| Rappel | Buy gear for 400. Press Y at an outdoor wall or drop, W/S along the rope, A/D sideways, Y to exit |
+| Lean | Hold Mouse4 with A or D |
+| Prone | N to toggle, WASD to crawl |
+| Armor | Buy a vest for 600 in the equipment shop |
+
+This is a fan-made mod unaffiliated with the developers of Standard Procedures.
